@@ -3,6 +3,9 @@
 A Selenium WebDriver script in Python that automates a basic user flow on [Sauce Demo](https://www.saucedemo.com), a public practice e-commerce site: log in, verify the landing page, add a product to the cart, and confirm the cart updates.
 
 ## What the script does
+## Execution Proof
+![Test Execution Screenshot](test_passed.png)
+
 1. Opens Sauce Demo and logs in as `standard_user`.
 2. Waits for the products page and asserts that its title is "Products".
 3. Adds "Sauce Labs Backpack" to the cart.
@@ -45,3 +48,4 @@ Selenium Manager needs an internet connection the first time it fetches the driv
 - Refactor into the Page Object Model
 - Run in headless mode inside a GitHub Actions workflow
 - Run on a cloud grid for cross-browser testing
+
