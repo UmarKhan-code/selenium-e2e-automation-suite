@@ -30,7 +30,7 @@ If any assertion fails, the script raises an `AssertionError` that shows the exp
 git clone <your-repo-url>
 cd <your-repo-name>
 pip install -r requirements.txt
-python test_e2e_checkout.py
+python demo_e2e_checkout.py
 ```
 Selenium Manager needs an internet connection the first time it fetches the driver.
 
@@ -38,7 +38,11 @@ Selenium Manager needs an internet connection the first time it fetches the driv
 ```
 .
 ├── test_automation_demo.py   # Selenium script
-├── requirements.txt          # selenium
+├── .github/workflows/tests.yml
+├── tests/
+│   ├── conftest.py
+│   └── test_saucedemo.py
+├── requirements.txt          # selenium pytest
 ├── test_passed.png           # sample screenshot (generated on success)
 └── README.md
 ```
