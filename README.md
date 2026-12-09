@@ -47,7 +47,8 @@ Selenium Manager needs an internet connection the first time it fetches the driv
 ├── test_passed.png           # sample screenshot (generated on success)
 └── README.md
 ```
-
+## CI
+Tests run automatically on every push using GitHub Actions in headless Chrome.
 ## Possible next steps
 - Convert the script to `pytest` with separate tests for login, failed login and cart behavior
 - Refactor into the Page Object Model
