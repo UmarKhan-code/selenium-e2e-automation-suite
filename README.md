@@ -1,4 +1,5 @@
-﻿# Sauce Demo Login & Cart Automation (Python + Selenium)
+![Tests](https://github.com/UmarKhan-code/selenium-e2e-automation-suite/actions/workflows/tests.yml/badge.svg)
+ # Sauce Demo Login & Cart Automation (Python + Selenium)
 
 A Selenium WebDriver script in Python that automates a basic user flow on [Sauce Demo](https://www.saucedemo.com), a public practice e-commerce site: log in, verify the landing page, add a product to the cart, and confirm the cart updates.
 
