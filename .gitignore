@@ -2,7 +2,6 @@
 __pycache__/
 .pytest_cache/
 *.pyc
-*.py[codz]
 *$py.class
 
 # C extensions
