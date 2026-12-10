@@ -56,7 +56,7 @@ browserstack-sdk pytest -v -s tests/
 
 Result of a run across the three platforms:
 
-![BrowserStack build report](docs/browserstack-build.png)
+![BrowserStack build report](docs/Browserstack_Builds_ss.PNG)
 
 ## Debugging note
 My first CI runs failed even though the tests passed on my laptop. The log showed that pytest was importing an old practice script (then named `test_e2e_checkout.py`) because its name started with `test_`, and that script launched Chrome as soon as it was loaded, which fails on a runner with no display. Renaming it to `demo_e2e_checkout.py` fixed it, and the run has passed since.
