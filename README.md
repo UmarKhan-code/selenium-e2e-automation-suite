@@ -11,6 +11,11 @@ Automated UI tests for [Sauce Demo](https://www.saucedemo.com), a public practic
 | `test_failed_login_shows_error` | A wrong password shows the expected error message |
 | `test_add_to_cart` | Adding a product updates the cart badge to `1` |
 
+## Sample run
+Screenshot captured by the original standalone script (`demo_e2e_checkout.py`) after a successful login and add-to-cart on Sauce Demo:
+
+![Sample test run screenshot](test_passed.png)
+
 ## Concepts demonstrated
 - **Explicit waits:** `WebDriverWait` with `expected_conditions` waits for elements to be ready instead of using fixed `time.sleep()` pauses.
 - **Locator strategies:** `By.ID`, `By.CLASS_NAME` and `By.CSS_SELECTOR`.
